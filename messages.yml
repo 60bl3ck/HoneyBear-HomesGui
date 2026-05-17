@@ -1,0 +1,26 @@
+prefix: "<#FFD35C><bold>DOMY</bold><reset> <dark_gray>• "
+
+no-essentials: "<#ff4d4d>Nie znaleziono EssentialsX! Plugin nie może działać poprawnie."
+no-permission: "<#ff4d4d>Nie masz uprawnień do tej komendy."
+reload-success: "<#7DFF26>Konfiguracja pluginu została przeładowana."
+
+no-homes: "<#ff4d4d>Nie masz jeszcze żadnego zapisanego domu."
+
+home-set-success: "<#7DFF26>Dom został pomyślnie ustawiony."
+home-overwritten: "<#FFD35C>Dom o tej nazwie już istniał, więc jego lokalizacja została nadpisana."
+home-deleted: "<#ff4d4d>Usunięto dom <#FFD35C>%home%<#ff4d4d>!"
+home-click-teleport: "<#7DFF26>Teleportacja do domu <#FFD35C>%home%<#7DFF26>..."
+home-teleported: "<#7DFF26>Przeteleportowano do domu <#FFD35C>%home%<#7DFF26>."
+home-does-not-exist: "<#ff4d4d>Nie posiadasz ustawionego domu o nazwie <#FFD35C>%home%<#ff4d4d>."
+home-delete-usage: "<#ff4d4d>Podaj nazwę domu do usunięcia."
+home-set-usage: "<#ff4d4d>Podaj nazwę domu do ustawienia."
+
+home-limit-upgrade: "<#ff4d4d>Osiągnąłeś limit domów: <#FFD35C>%current%/%limit%<#ff4d4d>. <gray>Więcej slotów na domy możesz wykupić pod <#ff9d47>/dodatki<gray>."
+home-limit-max: "<#ff4d4d>Nie możesz ustawić więcej domów. <gray>Maksymalny limit to <#FFD35C>%limit%<gray>."
+
+bed-not-set: "<#ff4d4d>Nie masz ustawionego łóżka."
+bed-cannot-delete: "<#ff4d4d>Łóżko nie jest zwykłym domem i nie można go usunąć przez <#FFD35C>/delhome<#ff4d4d>."
+
+homes-current-title: "<gray>Twoje domy:"
+homes-current-entry: "<dark_gray>• <#FFD35C>%home%"
+homes-current-empty: "<dark_gray>• <#ff4d4d>Brak zapisanych domów"

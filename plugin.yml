@@ -1,0 +1,24 @@
+name: HoneyBear-HomesGui
+version: 1.0-SNAPSHOT
+main: pl.blackcode.besthomesgui.BestHomesGUIPlugin
+api-version: '1.21'
+author: 60bl3ck
+softdepend:
+  - Essentials
+
+commands:
+  homes:
+    description: Otwiera GUI domów gracza
+    usage: /homes
+
+  home:
+    description: Teleportuje do domu gracza
+    usage: /home <nazwa>
+
+  sethome:
+    description: Ustawia dom gracza
+    usage: /sethome <nazwa>
+
+  delhome:
+    description: Usuwa dom gracza
+    usage: /delhome <nazwa>

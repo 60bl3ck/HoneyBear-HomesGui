@@ -1,0 +1,29 @@
+gui:
+  title: "&0Twoje domy"
+  rows: 6
+  info-slot: 4
+  empty-slot: 22
+
+homes:
+  date-format: "dd.MM.yyyy HH:mm:ss"
+  unknown-date: "Nieznane"
+
+items:
+  info-material: COMPASS
+  home-material: RED_BED
+  empty-material: BARRIER
+
+slots:
+  homes:
+    - 10
+    - 12
+    - 14
+    - 16
+    - 28
+    - 30
+    - 32
+    - 34
+    - 37
+    - 39
+    - 41
+    - 43
